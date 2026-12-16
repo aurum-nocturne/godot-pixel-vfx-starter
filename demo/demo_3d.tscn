@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://demo/demo_3d.gd" id="1_demo3d"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 1
+background_color = Color(0.02, 0.02, 0.04, 1)
+glow_enabled = true
+glow_intensity = 1.2
+glow_bloom = 0.15
+
+[sub_resource type="PlaneMesh" id="ground"]
+size = Vector2(12, 8)
+
+[sub_resource type="StandardMaterial3D" id="groundmat"]
+albedo_color = Color(0.09, 0.085, 0.1, 1)
+roughness = 0.95
+
+[node name="Demo3D" type="Node3D"]
+script = ExtResource("1_demo3d")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("ground")
+surface_material_override/0 = SubResource("groundmat")
+
+[node name="Light" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.5, 0.866, 0, -0.866, 0.5, 0, 6, 0)
+light_energy = 0.4
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.65, 0.76, 0, -0.76, 0.65, 0, 4.8, 5.2)
+fov = 50.0
+current = true

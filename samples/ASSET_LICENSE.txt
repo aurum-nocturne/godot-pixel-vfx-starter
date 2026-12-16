@@ -1,0 +1,43 @@
+Aurum Nocturne Godot 4 Starter Samples — Asset License Agreement
+Copyright (c) 2026 Aurum Nocturne. All rights reserved.
+
+This license governs the starter art spritesheets and sound files inside
+`samples/` (`samples/pixel_vfx/` and `samples/magic_circle/`). All GDScript
+code, shaders, and scenes in `addons/`, `demo/`, and `tests/` are separately
+licensed under the MIT License in the repository root `LICENSE`.
+
+By using the sample assets in `samples/` ("the Assets"), you agree to the
+following terms:
+
+1. GRANT
+   You receive a non-exclusive, worldwide, perpetual, royalty-free license to
+   use the Assets in your own projects, commercial or non-commercial: games,
+   apps, videos, livestreams, animations, websites, and printed materials.
+
+2. MODIFICATION
+   You may modify the Assets (recolor, resize, crop, combine, re-time, etc.).
+   Modified Assets remain subject to this license.
+
+3. RESTRICTIONS
+   You may NOT:
+   a) sell, sublicense, share, or redistribute the Assets, alone or bundled,
+      whether in their original or modified form, as standalone assets (e.g.
+      in asset packs, template asset libraries, sprite collections, or stock
+      media libraries);
+   b) make the Assets available in a form that lets others extract and reuse
+      them as standalone assets (normal use inside a compiled/packaged game or
+      open-source game project demo is fine);
+   c) use the Assets as training data for machine-learning models;
+   d) claim the Assets themselves as your own original work.
+
+4. TEAM USE
+   This starter license covers individuals and teams working on their projects.
+
+5. NO WARRANTY
+   The Assets are provided "as is", without warranty of any kind. The author is
+   not liable for any damages arising from their use.
+
+6. CREDIT
+   Credit ("VFX & SFX: Aurum Nocturne") is appreciated but not required.
+
+Contact & full packs: https://usasori-data.itch.io/ | https://tessarune.dev/

@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://addons/aurum_vfx/shaders/magic_circle_flipbook.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" path="res://samples/magic_circle/fire-pentagram.png" id="2_sheet"]
+[ext_resource type="Texture2D" path="res://samples/magic_circle/fire-pentagram_cast.png" id="3_cast"]
+
+[sub_resource type="ShaderMaterial" id="mat"]
+render_priority = 0
+shader = ExtResource("1_shader")
+shader_parameter/sheet = ExtResource("2_sheet")
+shader_parameter/columns = 8
+shader_parameter/rows = 6
+shader_parameter/frame_count = 48
+shader_parameter/fps = 12.0
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/intensity = 1.5
+shader_parameter/time_offset = 0.0
+shader_parameter/cast_sheet = ExtResource("3_cast")
+shader_parameter/cast_rows = 3
+shader_parameter/cast_frame_count = 24
+shader_parameter/clock = -1.0
+
+[sub_resource type="QuadMesh" id="quad"]
+size = Vector2(2, 2)
+orientation = 1
+
+[node name="FirePentagram3D" type="MeshInstance3D"]
+cast_shadow = 0
+mesh = SubResource("quad")
+surface_material_override/0 = SubResource("mat")

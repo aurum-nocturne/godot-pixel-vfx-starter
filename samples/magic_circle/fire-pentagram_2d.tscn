@@ -1,0 +1,12 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://samples/magic_circle/fire-pentagram.tres" id="1_frames"]
+
+[sub_resource type="CanvasItemMaterial" id="additive"]
+blend_mode = 1
+
+[node name="FirePentagram2D" type="AnimatedSprite2D"]
+material = SubResource("additive")
+sprite_frames = ExtResource("1_frames")
+animation = &"loop"
+autoplay = "loop"
