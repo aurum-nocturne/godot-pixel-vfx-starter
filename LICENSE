@@ -5,10 +5,10 @@ Copyright (c) 2026 Aurum Nocturne
 Scope note:
 This MIT License applies to all code, GDScript addon scripts, shaders, scenes,
 tests, and documentation in this repository (`addons/`, `demo/`, `tests/`, `docs/`).
-The bundled starter preview art and sound files in `samples/` are governed by
-`samples/ASSET_LICENSE.txt` (free for commercial and non-commercial games and
-interactive projects; standalone asset pack redistribution and ML training are
-prohibited).
+The 5 bundled free starter sample assets in `samples/` are governed by
+`samples/ASSET_LICENSE.txt` (Creative Commons Attribution 4.0 International,
+CC BY 4.0, with attribution to Aurum Nocturne). Full paid packs on itch.io are
+licensed separately under their commercial pack licenses.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

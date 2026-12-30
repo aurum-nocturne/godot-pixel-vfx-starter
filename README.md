@@ -2,7 +2,7 @@
 
 Lightweight MIT-licensed Godot 4 runtime for frame-accurate pixel VFX playback, runtime sprite-sheet slicing, and 2D/3D cast-to-loop magic circles — bundled with 5 commercial-ready starter effects and an interactive F5 demo.
 
-Godot 4.3–4.6 | MIT Code License | Free Commercial Starter Samples Included
+Godot 4.3–4.6 | MIT Code License | CC BY 4.0 Bundled Starter Samples
 
 ![Aurum VFX Starter preview showing PixelVfxPlayer hit-frame signals and 2D/3D MagicCircleCaster](docs/preview.gif)
 
@@ -35,7 +35,7 @@ godot-pixel-vfx-starter/
 ├── LICENSE                         # MIT License (code, shaders, scenes, addon)
 ├── project.godot                   # Open in Godot 4.3+ and press F5
 ├── addons/aurum_vfx/
-│   ├── plugin.cfg                  # EditorPlugin metadata ("Aurum VFX Starter" v1.0.0)
+│   ├── plugin.cfg                  # EditorPlugin metadata ("Aurum VFX Starter" v1.0.1)
 │   ├── plugin.gd
 │   ├── icon.svg
 │   ├── pixel_vfx_player.gd         # class_name PixelVfxPlayer extends AnimatedSprite2D
@@ -43,8 +43,13 @@ godot-pixel-vfx-starter/
 │   ├── magic_circle_caster.gd      # class_name MagicCircleCaster extends RefCounted
 │   └── shaders/
 │       └── magic_circle_flipbook.gdshader
+├── docs/
+│   ├── .gdignore                   # Keeps README/store media out of Godot project imports
+│   ├── assetlib_icon.png           # 256x256 Asset Library icon
+│   ├── preview.gif                 # Animated README preview
+│   └── social_preview.png          # 1280x640 social card
 ├── samples/
-│   ├── ASSET_LICENSE.txt           # Free commercial & non-commercial game use license
+│   ├── ASSET_LICENSE.txt           # CC BY 4.0 (5 bundled starter samples only)
 │   ├── pixel_vfx/
 │   │   ├── starter_catalog.gd      # class_name AurumStarterVfx (registers the 4 pixel VFX)
 │   │   ├── sprites/<id>_sheet.png  # 4 horizontal 64x64 strips (32-color palette)
@@ -235,4 +240,4 @@ This repository includes the MIT Godot 4 runtime and 5 free sample effects. Full
 This repository uses a two-tier license:
 
 - **Code, addon scripts, shaders, scenes, and tests** (`addons/`, `demo/`, `tests/`): **MIT License** — see [`LICENSE`](LICENSE).
-- **Bundled starter art & SFX** (`samples/`): **Free Starter Asset License** — see [`samples/ASSET_LICENSE.txt`](samples/ASSET_LICENSE.txt). Free for commercial and non-commercial games and interactive projects; standalone asset pack redistribution and ML training are prohibited.
+- **Bundled starter art & SFX** (`samples/` — 5 effects only): **Creative Commons Attribution 4.0 International (CC BY 4.0)** — see [`samples/ASSET_LICENSE.txt`](samples/ASSET_LICENSE.txt). Free to share, modify, and use commercially with attribution (`Aurum Nocturne`). Full paid asset packs on itch.io are governed by their own commercial pack licenses.

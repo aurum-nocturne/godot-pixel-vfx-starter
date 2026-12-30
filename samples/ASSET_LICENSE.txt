@@ -1,43 +1,36 @@
-Aurum Nocturne Godot 4 Starter Samples — Asset License Agreement
-Copyright (c) 2026 Aurum Nocturne. All rights reserved.
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
 
-This license governs the starter art spritesheets and sound files inside
-`samples/` (`samples/pixel_vfx/` and `samples/magic_circle/`). All GDScript
-code, shaders, and scenes in `addons/`, `demo/`, and `tests/` are separately
-licensed under the MIT License in the repository root `LICENSE`.
+Copyright (c) 2026 Aurum Nocturne
 
-By using the sample assets in `samples/` ("the Assets"), you agree to the
-following terms:
+Scope:
+This CC BY 4.0 license applies ONLY to the 5 bundled free starter sample assets
+inside `samples/` (`samples/pixel_vfx/` and `samples/magic_circle/`):
+  - fireball (64x64 sprite strip, SpriteFrames, OGG SFX)
+  - abyss_crush (64x64 sprite strip, SpriteFrames, OGG SFX)
+  - sword_slash (64x64 sprite strip, SpriteFrames, OGG SFX)
+  - heal_chime (64x64 sprite strip, SpriteFrames, OGG SFX)
+  - fire-pentagram (256x256 cast & loop sheets, SpriteFrames, 2D/3D scenes)
 
-1. GRANT
-   You receive a non-exclusive, worldwide, perpetual, royalty-free license to
-   use the Assets in your own projects, commercial or non-commercial: games,
-   apps, videos, livestreams, animations, websites, and printed materials.
+All GDScript code, shaders, addon files, demo scenes, and tests in `addons/`,
+`demo/`, and `tests/` are separately licensed under the MIT License in the
+repository root `LICENSE`.
 
-2. MODIFICATION
-   You may modify the Assets (recolor, resize, crop, combine, re-time, etc.).
-   Modified Assets remain subject to this license.
+Full paid asset packs sold separately on itch.io (Pixel Spell & Hit VFX Vol.1-3,
+Magic Circle VFX Vol.1-6, and the 19-pack Complete Asset Megapack) are governed
+by their own commercial pack licenses and are NOT included in this repository.
 
-3. RESTRICTIONS
-   You may NOT:
-   a) sell, sublicense, share, or redistribute the Assets, alone or bundled,
-      whether in their original or modified form, as standalone assets (e.g.
-      in asset packs, template asset libraries, sprite collections, or stock
-      media libraries);
-   b) make the Assets available in a form that lets others extract and reuse
-      them as standalone assets (normal use inside a compiled/packaged game or
-      open-source game project demo is fine);
-   c) use the Assets as training data for machine-learning models;
-   d) claim the Assets themselves as your own original work.
+Under CC BY 4.0, you are free to:
+  - Share: copy and redistribute the 5 bundled starter samples in any medium or format.
+  - Adapt: remix, transform, and build upon them for any purpose, including commercially.
 
-4. TEAM USE
-   This starter license covers individuals and teams working on their projects.
+Under the following terms:
+  - Attribution: You must give appropriate credit (e.g. "VFX & SFX: Aurum Nocturne"),
+    provide a link to the license (https://creativecommons.org/licenses/by/4.0/),
+    and indicate if changes were made.
+  - No additional restrictions: You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
 
-5. NO WARRANTY
-   The Assets are provided "as is", without warranty of any kind. The author is
-   not liable for any damages arising from their use.
-
-6. CREDIT
-   Credit ("VFX & SFX: Aurum Nocturne") is appreciated but not required.
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 Contact & full packs: https://usasori-data.itch.io/ | https://tessarune.dev/
